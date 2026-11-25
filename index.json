@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "lishengjue 的 DSH 插件",
+    "en": "lishengjue's DSH plugins"
+  },
+  "description": {
+    "zh": "给 DeepSeek Harness 桌面版用的插件集合。",
+    "en": "Plugins for DeepSeek Harness desktop."
+  },
+  "metadata": {
+    "categories": {
+      "productivity": {
+        "title": {
+          "zh": "效率",
+          "en": "Productivity"
+        }
+      },
+      "utility": {
+        "title": {
+          "zh": "工具",
+          "en": "Utility"
+        }
+      }
+    },
+    "labels": {
+      "calendar": {
+        "title": {
+          "zh": "日历",
+          "en": "Calendar"
+        }
+      },
+      "schedule": {
+        "title": {
+          "zh": "日程",
+          "en": "Schedule"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-event-schedule",
+      "title": {
+        "zh": "事件安排",
+        "en": "Event Schedule"
+      },
+      "description": {
+        "zh": "月历 / 周时间线 / 每日三视图的日历面板，支持单日、多日、每周重复事项与打钩完成，可从 .ics/.csv/.json 导入日程。",
+        "en": "Calendar panel for DSH: month grid, week timeline and daily view with repeating events, check-off, sticky notes, restore points and .ics/.csv/.json import."
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0Ij4KICA8cmVjdCB4PSI3IiB5PSIxMSIgd2lkdGg9IjUwIiBoZWlnaHQ9IjQ2IiByeD0iOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I3ZGRkIiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cGF0aCBkPSJNNyAyNGg1MCIgc3Ryb2tlPSIjM2I3ZGRkIiBzdHJva2Utd2lkdGg9IjQiLz4KICA8cGF0aCBkPSJNMjAgN3Y4TTQ0IDd2OCIgc3Ryb2tlPSIjM2I3ZGRkIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxyZWN0IHg9IjE3IiB5PSIzMSIgd2lkdGg9IjEyIiBoZWlnaHQ9IjciIHJ4PSIyLjUiIGZpbGw9IiNlNTQ4NGQiLz4KICA8cmVjdCB4PSIzNSIgeT0iMzEiIHdpZHRoPSIxMiIgaGVpZ2h0PSI3IiByeD0iMi41IiBmaWxsPSIjMmY5ZTZmIi8+CiAgPHJlY3QgeD0iMTciIHk9IjQyIiB3aWR0aD0iMTIiIGhlaWdodD0iNyIgcng9IjIuNSIgZmlsbD0iI2M3N2QwOSIvPgogIDxyZWN0IHg9IjM1IiB5PSI0MiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjciIHJ4PSIyLjUiIGZpbGw9IiMzYjdkZGQiLz4KPC9zdmc+Cg==",
+      "author": "lishengjue",
+      "homepage": "https://github.com/lishengjue/dsh-event-schedule",
+      "repository": {
+        "url": "https://github.com/lishengjue/dsh-event-schedule"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "dsh",
+          "calendar",
+          "schedule",
+          "timetable",
+          "events"
+        ],
+        "labels": [
+          "calendar",
+          "schedule"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1795604747,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lishengjue/dsh-event-schedule",
+            "commit": "a9d1eed73e6ccfa2962e87e819a31293dc7f44ab"
+          }
+        }
+      ]
+    }
+  ]
+}
