@@ -5,6 +5,8 @@
 给 [DeepSeek Harness](https://github.com/deepseek-ai) 桌面版加的日历面板：**月历 / 周时间线 / 每日** 三个视图，
 支持单日、多日、每周重复事项，可打钩完成，带小贴纸日记和还原点，还能从日程表文件批量导入工作安排。
 
+A calendar panel for DeepSeek Harness: month grid, week timeline and daily view, with repeating events, check-off, sticky notes, restore points, and .ics/.csv/.json schedule import.
+
 插件装好后会出现在左侧栏（和「插件市场」「QQ 机器人」同一列），点开即是「事件安排」面板。
 **首次安装是空日历**——没有任何内置数据，你可以从零开始记自己的事。
 
